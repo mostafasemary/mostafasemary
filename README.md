@@ -65,12 +65,3 @@
 
 ###
 
-[![Boot.dev Learn SQL certificate](https://api.boot.dev/v1/static/certificate/130e032b-ffa4-44b7-a266-785b810cb619)](https://www.boot.dev/certificates/130e032b-ffa4-44b7-a266-785b810cb619)
-
-<picture data-importer="pacman">
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/mostafasemary/mostafasemary/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/mostafasemary/mostafasemary/pacman-output/pacman-contribution-graph.svg?game=pacman">
-  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/mostafasemary/mostafasemary/pacman-output/pacman-contribution-graph.svg?game=pacman">
-</picture>
-
-###
